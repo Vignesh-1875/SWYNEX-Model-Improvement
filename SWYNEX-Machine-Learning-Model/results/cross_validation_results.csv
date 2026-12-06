@@ -1,0 +1,15 @@
+Model,Fold,F1 Score
+Selected model with engineered features (untuned),Fold 1,0.732143
+Selected model with engineered features (untuned),Fold 2,0.699029
+Selected model with engineered features (untuned),Fold 3,0.750000
+Selected model with engineered features (untuned),Fold 4,0.713043
+Selected model with engineered features (untuned),Fold 5,0.761905
+Selected model with engineered features (untuned),Mean,0.731224
+Selected model with engineered features (untuned),Std (sample),0.025796
+Tuned best candidate,Fold 1,0.732143
+Tuned best candidate,Fold 2,0.711538
+Tuned best candidate,Fold 3,0.769231
+Tuned best candidate,Fold 4,0.713043
+Tuned best candidate,Fold 5,0.761905
+Tuned best candidate,Mean,0.737572
+Tuned best candidate,Std (sample),0.026941
